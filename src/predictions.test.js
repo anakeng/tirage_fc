@@ -13,7 +13,7 @@ test('un tirage crée trois affiches distinctes avec des équipes différentes',
     assert.ok(draw.competition.teams.includes(draw.home));
     assert.ok(draw.competition.teams.includes(draw.away));
   });
-  assert.match(formatDrawsForCopy(draws), /Rencontres et scores simulés\./);
+  assert.doesNotMatch(formatDrawsForCopy(draws), /Projection|Rencontres et scores simulés/);
 });
 
 test('les conditions suivent le score simulé', () => {

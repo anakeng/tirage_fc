@@ -79,7 +79,6 @@ export function generateDraws(activeCompetitions, rng = Math.random) {
       competition,
       home,
       away,
-      projectedScore: `${homeGoals} – ${awayGoals}`,
       ...describeCondition(type, homeGoals, awayGoals, rng),
     };
   });
@@ -87,6 +86,6 @@ export function generateDraws(activeCompetitions, rng = Math.random) {
 
 export function formatDrawsForCopy(draws) {
   return ['TIRAGE FC · Simulation', ...draws.map((draw, index) =>
-    `${index + 1}. ${draw.competition.name}${draw.competition.variant ? ` (${draw.competition.variant})` : ''} | ${draw.home} – ${draw.away} | ${draw.condition} : ${draw.selection} | Projection ${draw.projectedScore}`,
-  ), 'Rencontres et scores simulés.'].join('\n');
+    `${index + 1}. ${draw.competition.name}${draw.competition.variant ? ` (${draw.competition.variant})` : ''} | ${draw.home} – ${draw.away} | ${draw.condition} : ${draw.selection}`,
+  ), 'Tirages de démonstration.'].join('\n');
 }
