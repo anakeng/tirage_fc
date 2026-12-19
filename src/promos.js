@@ -47,7 +47,7 @@ const PROMOS = {
     },
   },
   "orange-d4e5f6a7-b8c9-0123-defa-234567890123": {
-    code: "IAPRONO",
+    code: "8A30",
     type: "bot",
     affiliateLink: "https://reffpa.com/L?tag=d_6040870m_1599c_&site=6040870&ad=1599",
     theme: "orange",
